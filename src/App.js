@@ -1,7 +1,7 @@
 import "./App.css";
 import ManHinhMayTinh from "./ManHinhMayTinh";
 import NutBamMayTinh from "./NutBamMayTinh";
-import {useState} from "react";
+import { useState } from "react";
 
 function App() {
   const [textManHinh, setTextManHinh] = useState("");
